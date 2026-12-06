@@ -1,199 +1,502 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dinesh N | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinesh N | Data Analyst, Junior Data Scientist &amp; AI/ML Portfolio</title>
+  <meta name="description" content="Scroll-driven career story of Dinesh N, Data Science graduate (First Class with Distinction) from Chennai. Targeting Data Analyst, Junior Data Scientist, AI/ML, and Python Developer roles.">
+  <meta name="keywords" content="Data Analyst, Python, SQL, Machine Learning, Power BI, Junior Data Scientist, AI/ML, Python Developer, Dinesh N, Chennai">
+  <meta name="author" content="Dinesh N">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Dinesh N | Turning Data into Decisions">
+  <meta property="og:description" content="Career story of Dinesh N — Data Science graduate skilled in Python, SQL, Machine Learning, and Power BI.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dineshmj2021.github.io/digital-portfolio1/">
+  <meta property="og:image" content="https://dineshmj2021.github.io/digital-portfolio1/d.jpeg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main story</a>
 
-<header>
-    <img src="d.jpeg" alt="Dinesh" class="profile-img">
-    <h1>DINESH N</h1>
-    <p>Aspiring Data Analyst | Data Science Graduate</p>
-</header>
+  <!-- Sticky Top Navigation -->
+  <header class="site-header" id="top">
+    <nav class="top-nav container" aria-label="Chapter navigation">
+      <a href="#hero" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Dinesh N</span>
+      </a>
 
-<nav>
-    <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#internships">Internships</a></li>
-        <li><a href="#certifications">Certificates</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-</nav>
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-links"
+        aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
 
-<section id="about">
-    <h2>About Me</h2>
-    <p>
-       Aspiring Data Analyst and Data Science graduate with a strong foundation in Python, SQL, Power BI, Excel, Pandas, NumPy, Statistics, Machine Learning, and Data Visualization.
-    Passionate about transforming data into meaningful insights and supporting data-driven decision-making. Seeking an entry-level role where I can apply my analytical skills, contribute to organizational success, and continuously expand my knowledge in the field of data analytics.
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#ch1">Beginning</a></li>
+        <li><a href="#ch2">College</a></li>
+        <li><a href="#ch3">Field &amp; Internships</a></li>
+        <li><a href="#ch4">Wins</a></li>
+        <li><a href="#ch5">Projects</a></li>
+        <li><a href="#ch6">After College</a></li>
+        <li><a href="#ch7">Certifications</a></li>
+        <li><a href="#next">What's Next</a></li>
+        <li>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to light theme" title="Toggle dark/light theme">
+            <span class="theme-icon" aria-hidden="true">☀</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
 
-    </p>
-</section>
+  <!-- Sticky Side Progress Timeline (2022 -> 2026+) -->
+  <aside class="story-rail" aria-label="Career timeline progress">
+    <div class="rail-years">
+      <span class="rail-year-start">2022</span>
+      <div class="rail-track" aria-hidden="true">
+        <div class="rail-fill" id="rail-fill"></div>
+      </div>
+      <span class="rail-year-end">2026+</span>
+    </div>
 
-<section id="education">
-    <h2>Education</h2>
+    <ol class="rail-steps">
+      <li><a href="#hero" data-step="hero" class="rail-dot is-active"><span class="rail-label">Intro</span></a></li>
+      <li><a href="#ch1" data-step="ch1" class="rail-dot"><span class="rail-label">2022–23 · Beginning</span></a></li>
+      <li><a href="#ch2" data-step="ch2" class="rail-dot"><span class="rail-label">2023–26 · College</span></a></li>
+      <li><a href="#ch3" data-step="ch3" class="rail-dot"><span class="rail-label">2024–25 · Fieldwork</span></a></li>
+      <li><a href="#ch4" data-step="ch4" class="rail-dot"><span class="rail-label">Wins</span></a></li>
+      <li><a href="#ch5" data-step="ch5" class="rail-dot"><span class="rail-label">Projects</span></a></li>
+      <li><a href="#ch6" data-step="ch6" class="rail-dot"><span class="rail-label">2026+ · Work</span></a></li>
+      <li><a href="#ch7" data-step="ch7" class="rail-dot"><span class="rail-label">Certifications</span></a></li>
+      <li><a href="#next" data-step="next" class="rail-dot"><span class="rail-label">What's Next</span></a></li>
+    </ol>
+  </aside>
 
-    <div class="card-container">
-        <div class="card">
-            <h3>B.Sc Computer Science with Data Science</h3>
-            <p>D.R.B.C.C.C Hindu College, Pattabiram</p>
+  <main id="main-content">
+    <!-- 0. HERO -->
+    <section id="hero" class="chapter chapter--hero" data-chapter="hero">
+      <div class="parallax-orb orb-1" data-parallax="0.18" aria-hidden="true"></div>
+      <div class="parallax-orb orb-2" data-parallax="-0.12" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="chapter-kicker">Chennai, India · Career Story (2022–2026)</p>
+          <h1>
+            Dinesh N
+            <span class="hero-role">Data Analyst · Junior Data Scientist · AI/ML &amp; Python Developer</span>
+          </h1>
+          <p class="hero-tagline">Turning data into decisions.</p>
+          <p class="hero-summary">
+            B.Sc. Computer Science with Data Science graduate (First Class with Distinction) building ML models, OCR tools, SQL analytics, and production-ready data solutions.
+          </p>
+          <div class="hero-actions">
+            <a href="#ch1" class="btn btn-primary scroll-cue">
+              <span>Scroll to my story</span>
+              <span class="cue-arrow" aria-hidden="true">↓</span>
+            </a>
+            <a href="#ch5" class="btn btn-ghost">Explore projects</a>
+          </div>
         </div>
 
-        <div class="card">
-            <h3>Higher Secondary Education(12th)</h3>
-            <p>Government Higher Secondary School Thandurai</p>
+        <div class="hero-visual reveal" style="--delay: 120ms;">
+          <div class="portrait-frame">
+            <img src="d.jpeg" alt="Portrait of Dinesh N, Data Science graduate and aspiring Data Analyst" class="profile-img" width="320" height="320">
+            <div class="portrait-badge">First Class with Distinction</div>
+          </div>
         </div>
-    </div>
+      </div>
+    </section>
 
-</section>
-
-<section id="skills">
-    <h2>Skills</h2>
-
-    <div class="skills-grid">
-        <span>Python</span>
-        <span>SQL</span>
-        <span>Power BI</span>
-        <span>Excel</span>
-        <span>Pandas</span>
-        <span>NumPy</span>
-        <span>Statistics</span>
-        <span>Machine Learning</span>
-        <span>R Programming</span>
-        <span>MySQL</span>
-        <span>Git</span>
-        <span>GitHub</span>
-        <span>HTML</span>
-        <span>CSS</span>
-    </div>
-</section>
-
-<section id="projects">
-    <h2>Projects</h2>
-
-    <div class="card-container">
-
-        <a href="https://dineshmj2021.github.io/digital-portfolio1/" target="_blank" class="card">
-            <h3>Digital Portfolio</h3><b></b>
-            <p>Personal portfolio website showcasing projects and skills.</p>
-        </a>
-
-        <a href="https://sribble-to-digital-3dcwr7dwv5phnrdycjuwaq.streamlit.app/" target="_blank" class="card">
-            <h3>Scribble to Digital</h3><b></b>
-            <p>Converts hand-drawn sketches into digital outputs.</p>
-        </a>
-
-        <a href="https://car-price-predicter-m5kj8tsma2mct3vnzw4bkb.streamlit.app/" target="_blank" class="card">
-            <h3>Car Price Predictor</h3><b></b>
-            <p>Machine Learning model for vehicle price prediction.</p>
-        </a>
-
-    </div>
-</section>
-
-<section id="internships">
-    <h2>Internships</h2>
-
-    <div class="card-container">
-
-        <a href="https://drive.google.com/file/d/14glBxNgZwbHu5GdHZ1_LEDV8o-gz-nUM/view?usp=sharing" target="_blank" class="card">
-            <h3>Mobilizer & Data Collection Intern</h3><b></b>
-            <p><strong>Company:</strong> Naandi Foundation</p>
-            <p><strong>Duration:</strong> may 2025 - jun 2025</p>
-            <p>Click to View Certificate</p>
-        </a>
-
-        <a href="https://drive.google.com/file/d/1JUeZ8dBczE9Ugq2cEwX9ZDU-OgvJzDCI/view?usp=sharing" target="_blank" class="card">
-            <h3>AI/Machine Learning Intern(online)</h3><b></b>
-            <p><strong>Company:</strong> Internpe</p>
-            <p><strong>Duration:</strong> may 2025 - jun 2025</p>
-            <p>Click to View Certificate</p>
-        </a>
-
-    </div>
-</section>
-
-<section id="certifications">
-    <h2>Technical Certifications</h2>
-
-    <div class="card-container">
-
-        <a href="https://drive.google.com/file/d/1AMkzpxrEaQ16kBJKMuWFck-DxOXrR1YQ/view?usp=sharing" target="_blank" class="card">
-            <h3>Python Programming for Artificial Intelligence</h3>
-            <p>NASSCOM - Gold Category</p>
-        </a>
-
-        <a href="https://drive.google.com/file/d/15YydtX5CKFgBHyeFMnRu4DyhGQh1_Pi8/view?usp=sharing" target="_blank" class="card">
-            <h3>Foundation of Coding with Pyhton</h3>
-            <p>Infosys Springboard / Naan Mudhalvan</p>
-        </a>
-
-        <a href="https://drive.google.com/file/d/1hCXpunHVmd_TTHT5zrKRiBwHoz2NIgDZ/view?usp=sharing" target="_blank" class="card">
-            <h3>Business Strategy for Data Science(30 hours)</h3>
-            <p>Innovation Nest</p>
-        </a>
-
-        <a href="https://drive.google.com/file/d/1XiQOW7j4uUhDo-g7Rw4KvCoNxok2I4NV/view?usp=sharing" target="_blank" class="card">
-            <h3>Data Fundamentals(Earn a Credential)</h3>
-            <p>IBM SkillsBuild</p>
-        </a>
-        
-        <a href="https://drive.google.com/file/d/19Foo_FvEWO-t7t4l8aeUeOT8OqNZSihY/view?usp=sharing"target="_blank" class="card">
-            <h3>Fundamentals of web Development</h3>
-            <p>Edunet Foundation / Naan Mudhalvan</p>
-        </a>
-
-        <a href="https://drive.google.com/file/d/1N-BGAcpe5W_f6Mua-m1776jDBR_8IeiB/view?usp=sharing" target="_blank" class="card">
-            <h3>Research Analysis Using R Programming</h3>
-            <p>Workshop Certificate</p>
-        </a>
-        
-
-        <a href="https://drive.google.com/file/d/1vGs10ubtUfltDkPtgCWSxgTs-v0l3fX7/view?usp=sharing" target="_blank" class="card">
-            <h3>The Data Science Work Flow</h3>
-            <p>Workshop Certificate</p>
-        </a>
-
-        <a href="https://drive.google.com/file/d/1ZT4WZ-Nq1fM0l12mbTpBrVKXGd0zrhyU/view?usp=sharing" target="_blank" class="card">
-            <h3>Predictive Data Analytics using Python</h3>
-            <p>Workshop Certificate</p>
-        </a>
-
-        <a href ="https://drive.google.com/file/d/1WINaHlzloKvCfdNQjydgtSDtYlMYNde-/view?usp=sharing" target="_blank" class="card">
-            <h3>Pyhton Master course</h3>
-            <p>Aryu Academy's - Participation Certificate</p>
-        
-        </a>
+    <!-- CHAPTER 1: THE BEGINNING -->
+    <section id="ch1" class="chapter chapter--alt" data-chapter="ch1">
+      <div class="parallax-grid" data-parallax="0.08" aria-hidden="true"></div>
+      <div class="container chapter-inner">
+        <div class="chapter-header reveal">
+          <span class="chapter-tag">Chapter 01 · 2022–2023</span>
+          <h2>The Beginning</h2>
         </div>
-</section>
 
-<section id="resume">
-    <h2>Resume</h2>
+        <div class="story-split">
+          <article class="story-card story-card--featured reveal">
+            <p class="meta-line">Higher Secondary Education (12th) · 2022–2023</p>
+            <h3>Government Higher Secondary School, Thandurai</h3>
+            <p>
+              Completed Higher Secondary schooling in 2023, building the analytical curiosity that led me into Computer Science and Data Science.
+            </p>
+          </article>
 
-    <a href="https://drive.google.com/file/d/1aLIx06YR3Ogc3uMd5coF65ikuoSlLpNy/view?usp=sharing" target="_blank" class="btn">
-        Download Resume
-    </a>
-</section>
+          <article class="story-card reveal" style="--delay: 120ms;">
+            <p class="meta-line">Why I Chose Data Science</p>
+            <h3>From Raw Numbers to Clear Decisions</h3>
+            <!-- [PLACEHOLDER]: Replace the paragraph below with 1-2 personal sentences on what sparked your interest in data science during school. -->
+            <p class="placeholder-note">
+              [PLACEHOLDER: Add 1–2 sentences explaining the moment or subject in Class 12 that made you choose Data Science.]
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<section id="contact">
-    <h2>Contact</h2>
+    <!-- CHAPTER 2: COLLEGE YEARS -->
+    <section id="ch2" class="chapter" data-chapter="ch2">
+      <div class="container chapter-inner">
+        <div class="chapter-header reveal">
+          <span class="chapter-tag">Chapter 02 · 2023–2026</span>
+          <h2>College Years</h2>
+          <p class="chapter-sub">
+            B.Sc. Computer Science with Data Science · DRBCCC Hindu College, University of Madras · <strong>First Class with Distinction</strong>
+          </p>
+        </div>
 
-    <p>Email: dineshnagarajan78@gmail.com</p>
-    <p>LinkedIn:<a href="https://linkedin.com/in/dinesh-n-40b2802a9/" target="_blank"> linkedin.com/in/dinesh-n-40b2802a9/</a></p>
-    <p>GitHub:<a href="https://github.com/Dineshmj2021" target="_blank"> github.com/Dineshmj2021</a></p>
-</section>
+        <!-- [PLACEHOLDER]: If you want these grouped strictly into Year 1 / Year 2 / Year 3, update the three card headings below with exact year labels. -->
+        <div class="grid-3">
+          <article class="story-card reveal">
+            <span class="card-step">Core Programming &amp; DSA</span>
+            <h3>Languages &amp; Databases</h3>
+            <p>Built core problem-solving and querying foundations across programming and relational databases.</p>
+            <ul class="chip-list">
+              <li>Python</li>
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>R</li>
+              <li>Java (DSA)</li>
+            </ul>
+          </article>
 
-<footer>
-    <p>© 2026 Dinesh N</p>
-</footer>
+          <article class="story-card reveal" style="--delay: 100ms;">
+            <span class="card-step">Analytics &amp; Modeling</span>
+            <h3>Statistics, EDA &amp; ML</h3>
+            <p>Learned statistical inference, cleaning, visualization, and predictive modeling workflows.</p>
+            <ul class="chip-list">
+              <li>Statistics</li>
+              <li>Hypothesis Testing</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Matplotlib</li>
+              <li>Scikit-learn</li>
+            </ul>
+          </article>
 
-<script src="script.js"></script>
+          <article class="story-card reveal" style="--delay: 200ms;">
+            <span class="card-step">Workshops Attended</span>
+            <h3>Hands-On Practice</h3>
+            <ul class="timeline-mini">
+              <li>
+                <span class="mini-date">Dec 2024</span>
+                <a href="https://drive.google.com/file/d/1vGs10ubtUfltDkPtgCWSxgTs-v0l3fX7/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                  The Data Science Workflow ↗
+                </a>
+              </li>
+              <li>
+                <span class="mini-date">Feb 2025</span>
+                <a href="https://drive.google.com/file/d/1ZT4WZ-Nq1fM0l12mbTpBrVKXGd0zrhyU/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                  Predictive Data Analytics using Python ↗
+                </a>
+              </li>
+              <li>
+                <span class="mini-date">Sep 2025</span>
+                <a href="https://drive.google.com/file/d/1N-BGAcpe5W_f6Mua-m1776jDBR_8IeiB/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+                  Research Analysis using R ↗
+                </a>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
 
+    <!-- CHAPTER 3: LEARNING WHILE STUDYING -->
+    <section id="ch3" class="chapter chapter--alt" data-chapter="ch3">
+      <div class="container chapter-inner">
+        <div class="chapter-header reveal">
+          <span class="chapter-tag">Chapter 03 · Oct 2024 – Jun 2025</span>
+          <h2>Learning While Studying</h2>
+          <p class="chapter-sub">Real-world field data collection alongside early AI/ML and community internships.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="story-card reveal">
+            <p class="meta-line">Oct 2024 – Feb 2025 · Fieldwork</p>
+            <h3>Enumerator, 21st Livestock Census of India</h3>
+            <p>Collected and submitted accurate livestock data from ~3,000 households using the official Census mobile app.</p>
+          </article>
+
+          <article class="story-card reveal" style="--delay: 100ms;">
+            <p class="meta-line">May 2025 – Jun 2025 · Online</p>
+            <h3>AI/ML Intern — Internpe IT Solutions</h3>
+            <p>Practiced data preprocessing, built baseline ML prediction models, and learned train-test workflows.</p>
+            <a href="https://drive.google.com/file/d/1JUeZ8dBczE9Ugq2cEwX9ZDU-OgvJzDCI/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="card-link">
+              View Certificate ↗
+            </a>
+          </article>
+
+          <article class="story-card reveal" style="--delay: 200ms;">
+            <p class="meta-line">May 2025 – Jun 2025 · Outreach</p>
+            <h3>Mobilizer &amp; Data Collection Intern — Naandi Foundation</h3>
+            <p>Conducted student outreach, explained program details, and verified enrollment records for accuracy.</p>
+            <a href="https://drive.google.com/file/d/14glBxNgZwbHu5GdHZ1_LEDV8o-gz-nUM/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="card-link">
+              View Certificate ↗
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 4: COMPETITIONS AND WINS -->
+    <section id="ch4" class="chapter" data-chapter="ch4">
+      <div class="container chapter-inner">
+        <div class="chapter-header reveal">
+          <span class="chapter-tag">Chapter 04 · Competitions &amp; Events</span>
+          <h2>Competitions and Wins</h2>
+          <p class="chapter-sub">Technical competitions, speech, and writing events.</p>
+        </div>
+
+        <!-- [PLACEHOLDER]: Replace each badge card below with your actual competitions, wins, and speech/writing events with years. Duplicate or remove cards as needed. -->
+        <div class="grid-3">
+          <article class="badge-card reveal">
+            <div class="trophy-icon" aria-hidden="true">🏆</div>
+            <span class="badge-year">[YEAR]</span>
+            <h3>[PLACEHOLDER: Competition / Hackathon Title]</h3>
+            <p>[PLACEHOLDER: Placement or recognition and 1-line outcome.]</p>
+          </article>
+
+          <article class="badge-card reveal" style="--delay: 100ms;">
+            <div class="trophy-icon" aria-hidden="true">🎙️</div>
+            <span class="badge-year">[YEAR]</span>
+            <h3>[PLACEHOLDER: Speech / Debate Event]</h3>
+            <p>[PLACEHOLDER: Award or recognition and event organizer.]</p>
+          </article>
+
+          <article class="badge-card reveal" style="--delay: 200ms;">
+            <div class="trophy-icon" aria-hidden="true">✍️</div>
+            <span class="badge-year">[YEAR]</span>
+            <h3>[PLACEHOLDER: Essay / Technical Writing Event]</h3>
+            <p>[PLACEHOLDER: Award or recognition and topic.]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 5: PROJECTS I BUILT -->
+    <section id="ch5" class="chapter chapter--alt" data-chapter="ch5">
+      <div class="container chapter-inner">
+        <div class="chapter-header reveal">
+          <span class="chapter-tag">Chapter 05 · Applied Work</span>
+          <h2>Projects I Built</h2>
+          <p class="chapter-sub">From raw inputs to working models, dashboards, and deployed apps.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="project-card reveal">
+            <div class="project-head">
+              <h3>Customer Churn Prediction</h3>
+              <span class="project-tag">ML App</span>
+            </div>
+            <p class="pipeline-line">
+              <strong>Pipeline:</strong> Telecom customer data → ML churn risk classification → Retention actions in Streamlit
+            </p>
+            <ul class="chip-list">
+              <li>Python</li>
+              <li>Machine Learning</li>
+              <li>Scikit-learn</li>
+              <li>Streamlit</li>
+            </ul>
+            <div class="project-links">
+              <!-- [PLACEHOLDER]: Replace # with your Customer Churn Prediction GitHub repository URL -->
+              <a href="#ch5" class="card-link" aria-label="GitHub repository placeholder for Customer Churn Prediction">[PLACEHOLDER: Add GitHub Link]</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" style="--delay: 80ms;">
+            <div class="project-head">
+              <h3>Car Price Prediction</h3>
+              <span class="project-tag">Regression</span>
+            </div>
+            <p class="pipeline-line">
+              <strong>Pipeline:</strong> Used car listings → Preprocessing &amp; Linear Regression → Live price estimate in Streamlit
+            </p>
+            <ul class="chip-list">
+              <li>Python</li>
+              <li>Pandas</li>
+              <li>NumPy</li>
+              <li>Scikit-learn</li>
+              <li>Streamlit</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://car-price-predicter-m5kj8tsma2mct3vnzw4bkb.streamlit.app/" target="_blank" rel="noopener noreferrer" class="card-link">Live App ↗</a>
+              <!-- [PLACEHOLDER]: Replace # with your Car Price Prediction GitHub repository URL -->
+              <a href="#ch5" class="card-link" aria-label="GitHub repository placeholder for Car Price Prediction">[PLACEHOLDER: Add GitHub Link]</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" style="--delay: 140ms;">
+            <div class="project-head">
+              <h3>Scribble to Digital</h3>
+              <span class="project-tag">OCR + GenAI</span>
+            </div>
+            <p class="pipeline-line">
+              <strong>Pipeline:</strong> Handwritten note photos → OpenCV, Pytesseract OCR &amp; OpenAI API → Clean text &amp; to-do list
+            </p>
+            <ul class="chip-list">
+              <li>Python</li>
+              <li>OpenCV</li>
+              <li>Pytesseract</li>
+              <li>OpenAI API</li>
+              <li>Streamlit</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://sribble-to-digital-3dcwr7dwv5phnrdycjuwaq.streamlit.app/" target="_blank" rel="noopener noreferrer" class="card-link">Live App ↗</a>
+              <!-- [PLACEHOLDER]: Replace # with your Scribble to Digital GitHub repository URL -->
+              <a href="#ch5" class="card-link" aria-label="GitHub repository placeholder for Scribble to Digital">[PLACEHOLDER: Add GitHub Link]</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" style="--delay: 200ms;">
+            <div class="project-head">
+              <h3>Supply Chain Analytics Dashboard</h3>
+              <span class="project-tag">Practice Project</span>
+            </div>
+            <p class="pipeline-line">
+              <strong>Pipeline:</strong> Raw supply records → 9-table SQL schema &amp; 10 queries → Power BI delivery &amp; supplier KPIs
+            </p>
+            <ul class="chip-list">
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>Power BI</li>
+            </ul>
+            <div class="project-links">
+              <!-- [PLACEHOLDER]: Replace # with your Supply Chain Dashboard GitHub repository URL -->
+              <a href="#ch5" class="card-link" aria-label="GitHub repository placeholder for Supply Chain Analytics Dashboard">[PLACEHOLDER: Add GitHub Link]</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 6: AFTER COLLEGE -->
+    <section id="ch6" class="chapter" data-chapter="ch6">
+      <div class="container chapter-inner">
+        <div class="chapter-header reveal">
+          <span class="chapter-tag">Chapter 06 · 2026 – Present</span>
+          <h2>After College</h2>
+          <p class="chapter-sub">Transitioning from academic projects into industry delivery and client systems.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="story-card reveal">
+            <p class="meta-line">Jul 2026 – Sep 2026 · Online Internship</p>
+            <h3>Data Science Intern — Codec Technologies</h3>
+            <p>Performed EDA with Python, Pandas, and NumPy; built two ML projects including Customer Churn Prediction in Streamlit and published code on GitHub.</p>
+          </article>
+
+          <article class="story-card story-card--featured reveal" style="--delay: 120ms;">
+            <p class="meta-line">Jul 2026 – Present · Full-Time</p>
+            <h3>Graduate Trainee – Functional Support Executive, Intelizest Consulting Pvt Ltd</h3>
+            <p>Led a 3-month client EMS project from requirement gathering and process documentation to daily functional testing, issue tracking, and developer coordination.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 7: CERTIFICATIONS -->
+    <section id="ch7" class="chapter chapter--alt" data-chapter="ch7">
+      <div class="container chapter-inner">
+        <div class="chapter-header reveal">
+          <span class="chapter-tag">Chapter 07 · Verified Credentials</span>
+          <h2>Certifications</h2>
+          <p class="chapter-sub">Structured credentials across Python, Data Analytics, Generative AI, and Geodata ML.</p>
+        </div>
+
+        <div class="cert-grid">
+          <a href="https://drive.google.com/file/d/1AMkzpxrEaQ16kBJKMuWFck-DxOXrR1YQ/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-card reveal">
+            <h3>Python Programming for AI (Gold)</h3>
+            <p class="cert-issuer">NASSCOM FutureSkills Prime</p>
+            <span class="cert-date">March 2026</span>
+          </a>
+
+          <article class="cert-card reveal" style="--delay: 50ms;">
+            <h3>Data Analytics</h3>
+            <p class="cert-issuer">IBM SkillsBuild, ICT Academy</p>
+            <span class="cert-date">December 2025</span>
+          </article>
+
+          <a href="https://drive.google.com/file/d/1XiQOW7j4uUhDo-g7Rw4KvCoNxok2I4NV/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-card reveal" style="--delay: 100ms;">
+            <h3>Data Fundamentals</h3>
+            <p class="cert-issuer">IBM SkillsBuild</p>
+            <span class="cert-date">February 2026</span>
+          </a>
+
+          <article class="cert-card reveal" style="--delay: 150ms;">
+            <h3>Generative AI</h3>
+            <p class="cert-issuer">Google (Naan Mudhalvan, SmartBridge)</p>
+            <span class="cert-date">August 2026</span>
+          </article>
+
+          <article class="cert-card reveal" style="--delay: 200ms;">
+            <h3>AI/ML for Geodata Analytics (10 Hrs)</h3>
+            <p class="cert-issuer">IIRS, ISRO</p>
+            <span class="cert-date">August 2026</span>
+          </article>
+
+          <a href="https://drive.google.com/file/d/15YydtX5CKFgBHyeFMnRu4DyhGQh1_Pi8/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-card reveal" style="--delay: 250ms;">
+            <h3>Foundation of Coding with Python</h3>
+            <p class="cert-issuer">Infosys Springboard (Naan Mudhalvan)</p>
+            <span class="cert-date">November 2025</span>
+          </a>
+
+          <a href="https://drive.google.com/file/d/1hCXpunHVmd_TTHT5zrKRiBwHoz2NIgDZ/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="cert-card reveal" style="--delay: 300ms;">
+            <h3>Business Strategy for Data Science (30 Hrs)</h3>
+            <p class="cert-issuer">Innovation Nest</p>
+            <span class="cert-date">September 2024</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CHAPTER: WHAT'S NEXT -->
+    <section id="next" class="chapter chapter--finale" data-chapter="next">
+      <div class="parallax-orb orb-3" data-parallax="0.14" aria-hidden="true"></div>
+      <div class="container finale-box reveal">
+        <span class="chapter-tag">Final Chapter · What's Next</span>
+        <h2>Exploring New Opportunities</h2>
+        <p class="finale-text">
+          Targeting <strong>Data Analyst</strong>, <strong>Junior Data Scientist</strong>, <strong>AI/ML</strong>, and <strong>Python Developer</strong> roles in <strong>Chennai</strong> or <strong>Remote</strong>.
+        </p>
+
+        <div class="finale-actions">
+          <!-- [PLACEHOLDER]: Place your PDF at ./resume.pdf in the repo root, or replace href with your Google Drive link (https://drive.google.com/file/d/1aLIx06YR3Ogc3uMd5coF65ikuoSlLpNy/view?usp=sharing) -->
+          <a href="resume.pdf" download class="btn btn-primary">Download Resume (PDF)</a>
+          <a href="https://github.com/Dineshmj2021" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">View GitHub</a>
+          <a href="https://linkedin.com/in/dinesh-n-40b2802a9/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Connect on LinkedIn</a>
+          <a href="mailto:dineshnagarajan78@gmail.com" class="btn btn-ghost">Email Me</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Dinesh N · Pattabiram, Chennai</p>
+      <p>Built with HTML, CSS &amp; Vanilla JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <a href="#top" class="back-to-top" id="back-to-top" aria-label="Back to top">↑</a>
+
+  <script src="script.js"></script>
 </body>
 </html>
