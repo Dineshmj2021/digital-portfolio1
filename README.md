@@ -45,7 +45,7 @@ digital-portfolio1/
 ├── index.html      # Main portfolio chapters and content
 ├── style.css       # Layout, theme variables, banner, and responsive styles
 ├── script.js       # Scroll reveals, timeline sync, parallax, and theme toggle
-├── d.jpeg          # Profile portrait
+├── Dinesh_N.jpeg          # Profile portrait
 ├── banner.jpg      # Rectangular hero cover banner (recommended 1600x500px)
 ├── resume.pdf      # Downloadable resume PDF
 └── README.md       # Project documentation
